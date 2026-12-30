@@ -1,0 +1,12 @@
+:root{--bg:#F4F1FF;--p:#6D5BD0;--t:#2D2A40;--b:#E7E3F3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:15px/1.5 'Plus Jakarta Sans',system-ui,sans-serif}
+header,main{max-width:860px;margin:auto;padding:16px}h1{font-size:24px;margin:0 0 12px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+.card{background:#fff;border-radius:16px;padding:16px;margin-bottom:16px;box-shadow:0 2px 10px #6d5bd018;overflow-x:auto}
+button{background:var(--p);color:#fff;border:0;border-radius:12px;padding:9px 14px;font:inherit;cursor:pointer}
+button.alt{background:#fff;color:var(--p);border:1px solid var(--b)}button.on{background:#F7A8B8;color:var(--t)}button:disabled{opacity:.5}
+input,select{width:100%;padding:10px;border:1px solid var(--b);border-radius:12px;font:inherit;margin:4px 0 10px}
+p{white-space:pre-wrap;margin:4px 0 8px}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid var(--b);text-align:left}
+.bar{background:#A8DADC;border-radius:8px;padding:4px 8px;margin:4px 0;white-space:nowrap}
+.sw{width:44px;height:44px;border:2px solid var(--p);margin:4px}
+#toast{position:fixed;bottom:16px;left:50%;translate:-50%;background:var(--t);color:#fff;padding:10px 16px;border-radius:12px;display:none;max-width:90%}
