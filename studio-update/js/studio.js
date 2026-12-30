@@ -147,3 +147,4 @@ document.addEventListener('click', e => {
 });
 // pertahankan pilihan konten setelah halaman digambar ulang
 document.addEventListener('click', e => { if (e.target.dataset.page === 'Studio' && S.id) $('#sKonten').value = S.id; });
+render(); // tampilkan menu Studio segera
